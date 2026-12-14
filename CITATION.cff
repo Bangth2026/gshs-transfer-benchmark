@@ -11,4 +11,4 @@ authors:
     orcid: "https://orcid.org/0000-0001-5094-3128"
 repository-code: "https://github.com/Bangth2026/gshs-transfer-benchmark"
 keywords: [adolescent mental health, suicidal ideation, external validation, domain shift, missing data, GSHS, transformer, XGBoost]
-# doi: "10.5281/zenodo.XXXXXXX"   # TODO: fill in after the Zenodo release
+doi: "10.5281/zenodo.25179618"
