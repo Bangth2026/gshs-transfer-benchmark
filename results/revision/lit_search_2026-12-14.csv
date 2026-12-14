@@ -111,3 +111,15 @@ OpenAlex O1 (not in PubMed results),Keyword Index,exclude,X,
 OpenAlex O1 (not in PubMed results),SCCM congress abstracts,exclude,X,
 OpenAlex O1 (not in PubMed results),ISEE conference abstracts,exclude,X,
 OpenAlex O1 (not in PubMed results),Literary AI,exclude,X,
+IEEE Xplore P1,Predicting the level of generalized anxiety disorder of the coronavirus pandemic among college age students using artificial intelligence technology,exclude,O,"anxiety, college students"
+IEEE Xplore P1,Retracted: Artificial Intelligence for Predicting Mental Health Disorders in Adolescents,exclude,X,retracted
+IEEE Xplore P1,Multi-Class Prediction of Suicide Behavior of Adolescents Using Machine Learning Approach,exclude,N,"GSHS, internal test split only"
+IEEE Xplore P1,HuMamba: Adolescent Suicide Risk Detection with HuBERT and Mamba-Based Temporal Modeling,exclude,M,speech
+IEEE Xplore P1,iPonder: A Novel Approach to Multimodal Mental Health Diagnosis and Therapy for Teens via Deep Transfer Learning and Computer Vision,exclude,M,"vision, multimodal"
+IEEE Xplore P1,Machine Learning Based Student Mental Health Predictor,exclude,O,general mental health
+IEEE Xplore P1,Artificial Intelligence-driven Solution for Prompt Identification of Mental Health Concerns in Adolescents,exclude,O,general mental health
+IEEE Xplore P1,"Multi-Level Explainable AI for Predicting Student Depression Risk: Global, Subgroup, and Individual Insights",exclude,O,depression
+IEEE Xplore P1,Comparative Analysis of Heterogeneous Ensemble Models for Early Depression Prediction Among Undergraduates,exclude,O,depression
+IEEE Xplore P1,Anxiety Recognition of College Students Using a Takagi-Sugeno-Kang Fuzzy System Modeling Method and Deep Features,exclude,O,anxiety
+IEEE Xplore P1,DepGuard: Depression Recognition and Episode Monitoring System With a Ubiquitous Wrist-Worn Device,exclude,M,wearable
+IEEE Xplore P1,Retraction Notice: Artificial Intelligence for Predicting Mental Health Disorders in Adolescents,exclude,X,retraction notice
