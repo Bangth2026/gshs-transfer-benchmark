@@ -1,0 +1,11 @@
+{
+  "title": "Transfer of adolescent suicidal ideation models across countries and survey waves: code and aggregate results (GSHS, 16 Asian countries)",
+  "upload_type": "software",
+  "description": "Harmonisation, model and analysis code, plus aggregate result tables, for a leave-one-country-out and temporal transfer benchmark of eight learners (including a graph-informed set Transformer, FT-Transformer, XGBoost and LightGBM) on 19 Global School-based Student Health Surveys from 16 Asian countries. GSHS microdata are not included; they are available from the WHO NCD Microdata Repository under its terms of use.",
+  "creators": [
+    {"name": "Truong, Hai Bang", "affiliation": "Saigon International University", "orcid": "0000-0001-5094-3128"}
+  ],
+  "license": "MIT",
+  "keywords": ["adolescent mental health", "suicidal ideation", "external validation", "domain shift", "missing data", "GSHS", "transformer", "XGBoost"],
+  "access_right": "open"
+}

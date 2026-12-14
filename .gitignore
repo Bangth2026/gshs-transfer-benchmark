@@ -1,0 +1,11 @@
+# GSHS microdata must never be committed (WHO terms of use: no redistribution)
+*.dta
+*.sav
+*.parquet
+*.npy
+*.npz
+*.pt
+data/
+DATA/
+work/
+__pycache__/

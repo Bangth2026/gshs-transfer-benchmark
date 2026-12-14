@@ -1,0 +1,36 @@
+[
+ {
+  "target": "KHM",
+  "beta": [
+   0.8945,
+   0.9357,
+   0.861,
+   0.9705
+  ],
+  "A_offdiag_mean": 0.058846186846494675,
+  "A_offdiag_max": 0.2888692617416382,
+  "max_bias": 0.2803609371185303,
+  "median_abs_attention_logit": 0.43425196409225464,
+  "mean_abs_pred_change": 0.00042295854655094445,
+  "max_abs_pred_change": 0.006987571716308594,
+  "auroc_with": 0.7528476815102425,
+  "auroc_beta0": 0.7526356140072598
+ },
+ {
+  "target": "VNM",
+  "beta": [
+   0.9566,
+   0.9317,
+   0.9076,
+   1.0699
+  ],
+  "A_offdiag_mean": 0.05769719183444977,
+  "A_offdiag_max": 0.3018081486225128,
+  "max_bias": 0.322915643453598,
+  "median_abs_attention_logit": 0.2928771376609802,
+  "mean_abs_pred_change": 0.00015486560005228966,
+  "max_abs_pred_change": 0.0016283392906188965,
+  "auroc_with": 0.7382088041828301,
+  "auroc_beta0": 0.7381426884803508
+ }
+]
